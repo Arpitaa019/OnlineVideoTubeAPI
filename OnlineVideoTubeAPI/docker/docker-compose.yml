@@ -1,0 +1,50 @@
+version: '3.8'
+services:
+  user-service:
+    build: ../src/Services/UserService
+    ports:
+      - "5001:80"
+  video-service:
+    build: ../src/Services/VideoService
+    ports:
+      - "5002:80"
+  streaming-service:
+    build: ../src/Services/StreamingService
+    ports:
+      - "5003:80"
+  payment-service:
+    build: ../src/Services/PaymentService
+    ports:
+      - "5004:80"
+  notification-service:
+    build: ../src/Services/NotificationService
+    ports:
+      - "5005:80"
+  analytics-service:
+    build: ../src/Services/AnalyticsService
+    ports:
+      - "5006:80"
+  recommendation-service:
+    build: ../src/Services/RecommendationService
+    ports:
+      - "5007:80"
+  api-gateway:
+    build: ../src/ApiGateways/ApiGateway
+    ports:
+      - "8000:80"
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+  sql-server:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      SA_PASSWORD: "Your_password123"
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"

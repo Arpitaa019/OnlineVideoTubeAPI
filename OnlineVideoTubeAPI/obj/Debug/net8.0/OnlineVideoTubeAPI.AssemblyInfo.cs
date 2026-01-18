@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OnlineVideoTubeAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3b3a77fd4e0ce85fd4739ba4917d5672a1ddb069")]
 [assembly: System.Reflection.AssemblyProductAttribute("OnlineVideoTubeAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OnlineVideoTubeAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
