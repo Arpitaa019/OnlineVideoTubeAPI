@@ -1,0 +1,6 @@
+@OnlineVideoTubeAPI_HostAddress = http://localhost:5070
+
+GET {{OnlineVideoTubeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
